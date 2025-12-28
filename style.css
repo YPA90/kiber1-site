@@ -1,0 +1,46 @@
+.shapka{
+    background: rgb(169, 11, 148);
+    width: 95%;
+    margin: 0 auto;
+}
+
+.left-shapka {
+    background: rgb(169, 11, 148);
+    width: 45%;
+    display:  inline-block;
+}
+
+.right-shapka {
+    background: rgb(169, 11, 148);
+    width: 45%;
+    display:  inline-block;
+    text-align: right;
+}
+
+.knopka {
+    background: rgb(18, 43, 230);
+}
+.body  {
+     font-family: "Lobster", sans-serif;
+}
+
+.osnovnoy-kontent{
+    width: 90%;
+    margin: 0 auto;
+}
+
+.zagolovok {
+    text-align:center;
+    font-family: "Pacifico", cursive;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    font-size: 1em;
+}
+.podval{
+    width: 100%;
+    min-height: 50px;
+     background: rgb(169, 11, 148);
+}
+.kartinka{
+    margin: 20px;
+}
